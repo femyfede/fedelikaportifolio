@@ -20,6 +20,10 @@ export default {
       colors: {
         overlay: "hsl(var(--overlay))",
         whatsapp: "hsl(var(--whatsapp))",
+        support: {
+          DEFAULT: "hsl(var(--support))",
+          foreground: "hsl(var(--support-foreground))",
+        },
         coffee: {
           DEFAULT: "hsl(var(--coffee))",
           foreground: "hsl(var(--coffee-foreground))",

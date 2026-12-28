@@ -28,6 +28,8 @@
     --whatsapp: 149 55% 28%;
     --coffee: 51 100% 50%;
     --coffee-foreground: 51 60% 8%;
+    --support: 0 0% 100%;
+    --support-foreground: 0 0% 12%;
     --shadow-card: 0 12px 32px -20px hsl(160 6% 12% / 0.18);
     --portrait-mask: linear-gradient(to right, transparent 0%, black 28%);
     --hero-wash: linear-gradient(to right, hsl(var(--background)) 0%, hsl(var(--background)) 32%, hsl(var(--background) / 0.97) 40%, hsl(var(--background) / 0.22) 63%, transparent 100%);
