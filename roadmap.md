@@ -1,9 +1,9 @@
 # Portfolio upgrade
 
-## Current request: work photo gallery
+## Current request: AI home slideshow
 
-- [x] Add the three supplied photos in a sliding gallery without replacing the profile portrait.
-- [x] Verify automatic sliding, gallery controls, and phone/tablet/desktop layouts.
+- [x] Generate AI versions of the three work scenes to accompany the existing AI portrait.
+- [x] Use all four AI pictures in the home slideshow and check desktop and phone display.
 
 ## Earlier upgrade tasks
 
