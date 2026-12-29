@@ -3,13 +3,13 @@ import { useReducedMotion } from "framer-motion";
 import { ArrowDown, ArrowUpRight, Github, MapPin, Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import profileImage from "@/assets/fede.jpg";
+import profileImage from "@/assets/fedelika-ai-portrait.webp";
 import { profile } from "@/data/profile";
 import { workPhotos } from "@/data/work-photos";
 import { cn } from "@/lib/utils";
 
 const heroPhotos = [
-  { id: "portrait", src: profileImage, alt: "Fedelika Maxmus Ng’olo", title: "Fedelika Maxmus Ng’olo" },
+  { id: "portrait", src: profileImage, alt: "AI-generated professional portrait of Fedelika Maxmus Ng’olo", title: "Fedelika Maxmus Ng’olo" },
   ...workPhotos.map(photo => ({ id: photo.id, src: photo.src, alt: photo.alt, title: photo.title })),
 ];
 

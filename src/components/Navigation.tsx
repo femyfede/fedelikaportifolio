@@ -4,7 +4,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { Menu, X, Sun, Moon, ArrowUpRight, Smartphone } from "lucide-react";
 import { useTheme } from "@/hooks/use-theme";
 import { profile } from "@/data/profile";
-import profileImage from "@/assets/fede.jpg";
+import profileImage from "@/assets/fedelika-ai-portrait.webp";
 
 const navLinks = [
   { href: "#home", label: "Home" },
