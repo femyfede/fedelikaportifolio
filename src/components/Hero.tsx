@@ -83,7 +83,6 @@ export default function Hero() {
     </div>
     <div className="page-container relative z-10 py-12 pt-[360px] md:py-16">
       <div className="reveal max-w-lg lg:max-w-xl">
-        <p className="mb-6 flex items-center gap-2 text-xs font-medium text-accent"><span className="h-1.5 w-1.5 rounded-full bg-accent" />FOUNDER, BLECA SMARTLABS</p>
         <h1 className="font-display text-4xl font-medium leading-[1.08] sm:text-5xl lg:text-6xl">Fedelika Maxmus<br /><span className="text-accent">Ng’olo.</span></h1>
         <p className="mt-6 max-w-md font-display text-lg font-medium leading-relaxed md:text-xl">AI & Machine Learning. Data Analytics.<br className="hidden sm:block" /> Embedded AI. Technology Innovation.</p>
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground lg:max-w-md lg:text-base">I am a Data Science graduate building practical AI-powered solutions and leading innovation for real-world challenges in Tanzania.</p>
